@@ -1,0 +1,12 @@
+# Portal Berita Interaktif
+> Curated daily technology, hardware, EV, gadgets, and business news directory (https://railfansday.github.io/artikelsemuaberita1jam2).
+
+## Core Endpoints
+- [Home Catalog](https://railfansday.github.io/artikelsemuaberita1jam2/index.html): Latest interactive news catalog
+- [HTML Sitemap](https://railfansday.github.io/artikelsemuaberita1jam2/sitemap.html): Full flat directory of articles
+- [XML Sitemap](https://railfansday.github.io/artikelsemuaberita1jam2/sitemapindex.xml): Master sitemap index
+- [News Sitemap](https://railfansday.github.io/artikelsemuaberita1jam2/news-sitemap.xml): Last 48 hours news feed
+- [RSS Feed](https://railfansday.github.io/artikelsemuaberita1jam2/feed.xml): Main RSS 2.0 syndication
+- [JSON Feed](https://railfansday.github.io/artikelsemuaberita1jam2/feed.json): JSON Feed 1.1 endpoint
+
+## Latest Articles
