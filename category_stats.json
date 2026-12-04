@@ -1,6 +1,10 @@
 {
-  "generated_at": "2026-12-04T10:09:49.698902",
-  "total_articles": 0,
-  "by_category": {},
-  "top_sources": {}
+  "generated_at": "2026-12-04T23:52:39.453321",
+  "total_articles": 1,
+  "by_category": {
+    "General": 1
+  },
+  "top_sources": {
+    "The Verge": 1
+  }
 }

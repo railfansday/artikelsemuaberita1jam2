@@ -10,3 +10,4 @@
 - [JSON Feed](https://railfansday.github.io/artikelsemuaberita1jam2/feed.json): JSON Feed 1.1 endpoint
 
 ## Latest Articles
+- [The Verge’s 2026 holiday gift guide](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/the-verges-2026-holiday-gift-guide-1.html) (2026-11-06)
