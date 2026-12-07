@@ -1,14 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://railfansday.github.io/artikelsemuaberita1jam2/artikel/how-to-train-your-robot-with-odyssey-ceo-oliver-cameron-2.html</loc>
+    <loc>https://railfansday.github.io/artikelsemuaberita1jam2/artikel/xbox-now-lets-you-sign-in-with-a-google-or-apple-account-6.html</loc>
     <news:news>
       <news:publication>
         <news:name>Global News Desk</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-05T15:00:00Z</news:publication_date>
-      <news:title>How to train your robot, with Odyssey CEO Oliver Cameron</news:title>
+      <news:publication_date>2026-12-07T17:57:56Z</news:publication_date>
+      <news:title>Xbox now lets you sign in with a Google or Apple account</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://railfansday.github.io/artikelsemuaberita1jam2/artikel/industry-news-analogues-gorgeous-dac-finally-puts-game-boy-on-you-5.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T18:27:31Z</news:publication_date>
+      <news:title>Industry News: Analogue’s gorgeous DAC finally puts Game Boy on your CRT</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://railfansday.github.io/artikelsemuaberita1jam2/artikel/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-an-4.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T18:37:57Z</news:publication_date>
+      <news:title>Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://railfansday.github.io/artikelsemuaberita1jam2/artikel/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream-3.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T18:39:09Z</news:publication_date>
+      <news:title>Wing and DoorDash ramp up as drone delivery goes mainstream</news:title>
     </news:news>
   </url>
 </urlset>

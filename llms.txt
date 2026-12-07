@@ -10,5 +10,9 @@
 - [JSON Feed](https://railfansday.github.io/artikelsemuaberita1jam2/feed.json): JSON Feed 1.1 endpoint
 
 ## Latest Articles
+- [Xbox now lets you sign in with a Google or Apple account](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/xbox-now-lets-you-sign-in-with-a-google-or-apple-account-6.html) (2026-12-07)
+- [Industry News: Analogue’s gorgeous DAC finally puts Game Boy on your CRT](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/industry-news-analogues-gorgeous-dac-finally-puts-game-boy-on-you-5.html) (2026-12-07)
+- [Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-an-4.html) (2026-12-07)
+- [Wing and DoorDash ramp up as drone delivery goes mainstream](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream-3.html) (2026-12-07)
 - [How to train your robot, with Odyssey CEO Oliver Cameron](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/how-to-train-your-robot-with-odyssey-ceo-oliver-cameron-2.html) (2026-12-05)
 - [The Verge’s 2026 holiday gift guide](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/the-verges-2026-holiday-gift-guide-1.html) (2026-11-06)
