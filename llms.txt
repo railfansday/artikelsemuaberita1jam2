@@ -10,6 +10,7 @@
 - [JSON Feed](https://railfansday.github.io/artikelsemuaberita1jam2/feed.json): JSON Feed 1.1 endpoint
 
 ## Latest Articles
+- [Skydance&#8217;s co-CEO thinks it could be as big as YouTube](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/skydance8217s-co-ceo-thinks-it-could-be-as-big-as-youtube-7.html) (2026-12-08)
 - [Xbox now lets you sign in with a Google or Apple account](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/xbox-now-lets-you-sign-in-with-a-google-or-apple-account-6.html) (2026-12-07)
 - [Industry News: Analogue’s gorgeous DAC finally puts Game Boy on your CRT](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/industry-news-analogues-gorgeous-dac-finally-puts-game-boy-on-you-5.html) (2026-12-07)
 - [Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-an-4.html) (2026-12-07)

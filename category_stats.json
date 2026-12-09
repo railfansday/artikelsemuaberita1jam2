@@ -1,12 +1,13 @@
 {
-  "generated_at": "2026-12-08T13:14:44.733154",
-  "total_articles": 6,
+  "generated_at": "2026-12-09T02:24:27.835558",
+  "total_articles": 7,
   "by_category": {
+    "Business & Policy": 1,
     "AI & Tech": 2,
     "General": 4
   },
   "top_sources": {
-    "The Verge": 4,
+    "The Verge": 5,
     "TechCrunch": 2
   }
 }
