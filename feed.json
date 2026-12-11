@@ -5,6 +5,50 @@
   "feed_url": "https://railfansday.github.io/artikelsemuaberita1jam2/feed.json",
   "items": [
     {
+      "id": "12",
+      "url": "https://railfansday.github.io/artikelsemuaberita1jam2/artikel/industry-news-fbi-data-breach-exposed-personal-information-of-100-12.html",
+      "title": "Industry News: FBI data breach exposed personal information of 100,000 people, lawmaker claims",
+      "content_text": "It has been revealed that A senior U.S. lawmaker remarked a September cyberattack on the Federal Bureau of Investigation allowed hackers to steal the personal information of at least 100,000 people, and accused the FBI’s director of a “cover up” of a second data breach. Sources indicate that rep. Jamie Raskin, the most senior Democrat on the House Judiciary Committee, which is investigating the hack, noted Thursday that the stolen data included security clearance files of White House staff, fede",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/patel-2294916405.jpg?resize=1200,894",
+      "date_published": "2026-12-10T21:09:39+00:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "11",
+      "url": "https://railfansday.github.io/artikelsemuaberita1jam2/artikel/google-engineer-resigns-over-reckless-pace-of-ai-development-11.html",
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "content_text": "Jeff Klinger, a Google engineer for 14 years, publicly resigned on Thursday over AI safety concerns. Specifically, Klinger said his resignation was “because the firm broke its promise not to develop AI for autonomous weapons” and because he is “alarmed at the reckless pace of AI development at Google and other frontier labs.”. “When AI is used to improve AI, things move faster than we can handle,” Klinger wrote in his public resignation letter, noting that he has been increasingly worried about ",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Google-at-night.jpg?w=1024",
+      "date_published": "2026-12-10T21:14:59+00:00",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "10",
+      "url": "https://railfansday.github.io/artikelsemuaberita1jam2/artikel/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion-10.html",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "content_text": "In his third appearance before Congress this month, Jensen Huang shared a change Nvidia is making to its business that he thinks will better protect U.S. national security. In his opening statement for a closed-door briefing with the House Intelligence Committee, Huang said that the company will adopt an “end-to-end compliance business model when delivering Nvidia AI infrastructure.” This means that the company will supply complete computer systems, rather than individual parts, to its cloud pro",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2307679601.jpg?w=1024",
+      "date_published": "2026-12-10T21:20:03+00:00",
+      "tags": [
+        "Hardware & Chips"
+      ]
+    },
+    {
+      "id": "9",
+      "url": "https://railfansday.github.io/artikelsemuaberita1jam2/artikel/jensen-huang-claims-nvidia-will-retain-ownership-of-ai-cloud-syst-9.html",
+      "title": "Jensen Huang claims Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "content_text": "Nvidia will also limit access to its newly introduced Vera Rubin chips. Nvidia will also limit access to its upcoming Vera Rubin chips. Nvidia CEO Jensen Huang indicates the company will adopt a newly introduced compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will “retain ownership” of the computer systems it supplies to regional cloud providers, as reported earlier by Bloo",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C10.738933841028%2C100%2C78.522132317944&w=1200",
+      "date_published": "2026-12-10T21:28:16+00:00",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
       "id": "8",
       "url": "https://railfansday.github.io/artikelsemuaberita1jam2/artikel/nothing-prepares-to-be-more-than-a-challenger-in-ai-wearables-cla-8.html",
       "title": "Nothing prepares to be more than a challenger in AI wearables, claims Carl Pei",

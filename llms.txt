@@ -10,6 +10,10 @@
 - [JSON Feed](https://railfansday.github.io/artikelsemuaberita1jam2/feed.json): JSON Feed 1.1 endpoint
 
 ## Latest Articles
+- [Industry News: FBI data breach exposed personal information of 100,000 people, lawmaker claims](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/industry-news-fbi-data-breach-exposed-personal-information-of-100-12.html) (2026-12-10)
+- [Google engineer resigns over ‘reckless pace of AI development’](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/google-engineer-resigns-over-reckless-pace-of-ai-development-11.html) (2026-12-10)
+- [Here is Jensen Huang’s plan to stop Nvidia chip diversion](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion-10.html) (2026-12-10)
+- [Jensen Huang claims Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/jensen-huang-claims-nvidia-will-retain-ownership-of-ai-cloud-syst-9.html) (2026-12-10)
 - [Nothing prepares to be more than a challenger in AI wearables, claims Carl Pei](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/nothing-prepares-to-be-more-than-a-challenger-in-ai-wearables-cla-8.html) (2026-12-10)
 - [Skydance&#8217;s co-CEO thinks it could be as big as YouTube](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/skydance8217s-co-ceo-thinks-it-could-be-as-big-as-youtube-7.html) (2026-12-08)
 - [Xbox now lets you sign in with a Google or Apple account](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/xbox-now-lets-you-sign-in-with-a-google-or-apple-account-6.html) (2026-12-07)

@@ -1,5 +1,53 @@
 [
   {
+    "id": 12,
+    "title": "Industry News: FBI data breach exposed personal information of 100,000 people, lawmaker claims",
+    "url": "https://railfansday.github.io/artikelsemuaberita1jam2/artikel/industry-news-fbi-data-breach-exposed-personal-information-of-100-12.html",
+    "source_link": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/patel-2294916405.jpg?resize=1200,894",
+    "category": "General",
+    "sentiment": "⚖️ Neutral",
+    "source": "TechCrunch",
+    "published": "2026-12-10T21:09:39+00:00",
+    "snippet": "It has been revealed that A senior U.S. lawmaker remarked a September cyberattack on the Federal Bureau of Investigation allowed hackers to steal the personal information of at least 100,000 people, a"
+  },
+  {
+    "id": 11,
+    "title": "Google engineer resigns over ‘reckless pace of AI development’",
+    "url": "https://railfansday.github.io/artikelsemuaberita1jam2/artikel/google-engineer-resigns-over-reckless-pace-of-ai-development-11.html",
+    "source_link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Google-at-night.jpg?w=1024",
+    "category": "AI & Tech",
+    "sentiment": "⚖️ Neutral",
+    "source": "TechCrunch",
+    "published": "2026-12-10T21:14:59+00:00",
+    "snippet": "Jeff Klinger, a Google engineer for 14 years, publicly resigned on Thursday over AI safety concerns. Specifically, Klinger said his resignation was “because the firm broke its promise not to develop A"
+  },
+  {
+    "id": 10,
+    "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+    "url": "https://railfansday.github.io/artikelsemuaberita1jam2/artikel/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion-10.html",
+    "source_link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2307679601.jpg?w=1024",
+    "category": "Hardware & Chips",
+    "sentiment": "⚖️ Neutral",
+    "source": "TechCrunch",
+    "published": "2026-12-10T21:20:03+00:00",
+    "snippet": "In his third appearance before Congress this month, Jensen Huang shared a change Nvidia is making to its business that he thinks will better protect U.S. national security. In his opening statement fo"
+  },
+  {
+    "id": 9,
+    "title": "Jensen Huang claims Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+    "url": "https://railfansday.github.io/artikelsemuaberita1jam2/artikel/jensen-huang-claims-nvidia-will-retain-ownership-of-ai-cloud-syst-9.html",
+    "source_link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C10.738933841028%2C100%2C78.522132317944&w=1200",
+    "category": "AI & Tech",
+    "sentiment": "⚖️ Neutral",
+    "source": "The Verge",
+    "published": "2026-12-10T21:28:16+00:00",
+    "snippet": "Nvidia will also limit access to its newly introduced Vera Rubin chips. Nvidia will also limit access to its upcoming Vera Rubin chips. Nvidia CEO Jensen Huang indicates the company will adopt a newly"
+  },
+  {
     "id": 8,
     "title": "Nothing prepares to be more than a challenger in AI wearables, claims Carl Pei",
     "url": "https://railfansday.github.io/artikelsemuaberita1jam2/artikel/nothing-prepares-to-be-more-than-a-challenger-in-ai-wearables-cla-8.html",
