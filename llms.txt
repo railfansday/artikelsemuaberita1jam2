@@ -10,6 +10,8 @@
 - [JSON Feed](https://railfansday.github.io/artikelsemuaberita1jam2/feed.json): JSON Feed 1.1 endpoint
 
 ## Latest Articles
+- [Elizabeth Warren is sharpening her knives for AI industry](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/elizabeth-warren-is-sharpening-her-knives-for-ai-industry-14.html) (2026-12-11)
+- [Meta’s Muse Charm is a little too cute](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/metas-muse-charm-is-a-little-too-cute-13.html) (2026-12-11)
 - [Industry News: FBI data breach exposed personal information of 100,000 people, lawmaker claims](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/industry-news-fbi-data-breach-exposed-personal-information-of-100-12.html) (2026-12-10)
 - [Google engineer resigns over ‘reckless pace of AI development’](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/google-engineer-resigns-over-reckless-pace-of-ai-development-11.html) (2026-12-10)
 - [Here is Jensen Huang’s plan to stop Nvidia chip diversion](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion-10.html) (2026-12-10)

@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://railfansday.github.io/artikelsemuaberita1jam2/artikel/elizabeth-warren-is-sharpening-her-knives-for-ai-industry-14.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T13:00:00Z</news:publication_date>
+      <news:title>Elizabeth Warren is sharpening her knives for AI industry</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://railfansday.github.io/artikelsemuaberita1jam2/artikel/metas-muse-charm-is-a-little-too-cute-13.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T13:00:00Z</news:publication_date>
+      <news:title>Meta’s Muse Charm is a little too cute</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://railfansday.github.io/artikelsemuaberita1jam2/artikel/industry-news-fbi-data-breach-exposed-personal-information-of-100-12.html</loc>
     <news:news>
       <news:publication>
