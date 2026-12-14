@@ -10,6 +10,7 @@
 - [JSON Feed](https://railfansday.github.io/artikelsemuaberita1jam2/feed.json): JSON Feed 1.1 endpoint
 
 ## Latest Articles
+- [The best games of 2026](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/the-best-games-of-2026-16.html) (2026-12-14)
 - [The best apps to make fresh friends right now](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/the-best-apps-to-make-fresh-friends-right-now-15.html) (2026-12-13)
 - [Elizabeth Warren is sharpening her knives for AI industry](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/elizabeth-warren-is-sharpening-her-knives-for-ai-industry-14.html) (2026-12-11)
 - [Meta’s Muse Charm is a little too cute](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/metas-muse-charm-is-a-little-too-cute-13.html) (2026-12-11)
