@@ -5,6 +5,17 @@
   "feed_url": "https://railfansday.github.io/artikelsemuaberita1jam2/feed.json",
   "items": [
     {
+      "id": "17",
+      "url": "https://railfansday.github.io/artikelsemuaberita1jam2/artikel/latest-update-uks-cma-orders-whatsapp-to-allow-other-ai-agents-af-17.html",
+      "title": "Latest Update: UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "content_text": "The UK’s competition regulator has told Meta to allow third-party AI agents on WhatsApp after Instinct said last week that its agent had to stop serving users on the messaging app after December 14. Meta last year unveiled a policy that bans companies from using WhatsApp’s Business API to serve general-purpose chatbots to their customers on the messaging app, and though the policy faced pushback and competition concerns from governments around the globe, several companies that provide agents, li",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/02/whatsapp-iphone-icon.jpg?resize=1200,800",
+      "date_published": "2026-12-15T12:41:58+00:00",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
       "id": "16",
       "url": "https://railfansday.github.io/artikelsemuaberita1jam2/artikel/the-best-games-of-2026-16.html",
       "title": "The best games of 2026",
