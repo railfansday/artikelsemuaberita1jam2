@@ -10,6 +10,8 @@
 - [JSON Feed](https://railfansday.github.io/artikelsemuaberita1jam2/feed.json): JSON Feed 1.1 endpoint
 
 ## Latest Articles
+- [Google is limiting Search results for users who aren’t signed in](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/google-is-limiting-search-results-for-users-who-arent-signed-in-25.html) (2026-12-17)
+- [Tech Report: Tesla spent 2026 quietly quitting the car business](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/tech-report-tesla-spent-2026-quietly-quitting-the-car-business-24.html) (2026-12-17)
 - [Avengers: Doomsday is the quintessential Marvel disappointment](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/avengers-doomsday-is-the-quintessential-marvel-disappointment-23.html) (2026-12-16)
 - [Alexa is coming to the Amazon Photos app](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/alexa-is-coming-to-the-amazon-photos-app-22.html) (2026-12-16)
 - [Making embarrassing home videos is fun again, thanks to this mini camcorder](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini--21.html) (2026-12-16)

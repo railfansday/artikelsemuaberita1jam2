@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://railfansday.github.io/artikelsemuaberita1jam2/artikel/google-is-limiting-search-results-for-users-who-arent-signed-in-25.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T11:26:21Z</news:publication_date>
+      <news:title>Google is limiting Search results for users who aren’t signed in</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://railfansday.github.io/artikelsemuaberita1jam2/artikel/tech-report-tesla-spent-2026-quietly-quitting-the-car-business-24.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Global News Desk</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T12:00:00Z</news:publication_date>
+      <news:title>Tech Report: Tesla spent 2026 quietly quitting the car business</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://railfansday.github.io/artikelsemuaberita1jam2/artikel/avengers-doomsday-is-the-quintessential-marvel-disappointment-23.html</loc>
     <news:news>
       <news:publication>
@@ -64,17 +86,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T20:40:08Z</news:publication_date>
       <news:title>UC Berkeley professor launches platform to help academics protect and publish their work in the AI age</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://railfansday.github.io/artikelsemuaberita1jam2/artikel/latest-update-uks-cma-orders-whatsapp-to-allow-other-ai-agents-af-17.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Global News Desk</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T12:41:58Z</news:publication_date>
-      <news:title>Latest Update: UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct</news:title>
     </news:news>
   </url>
 </urlset>
