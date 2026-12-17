@@ -10,6 +10,12 @@
 - [JSON Feed](https://railfansday.github.io/artikelsemuaberita1jam2/feed.json): JSON Feed 1.1 endpoint
 
 ## Latest Articles
+- [Avengers: Doomsday is the quintessential Marvel disappointment](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/avengers-doomsday-is-the-quintessential-marvel-disappointment-23.html) (2026-12-16)
+- [Alexa is coming to the Amazon Photos app](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/alexa-is-coming-to-the-amazon-photos-app-22.html) (2026-12-16)
+- [Making embarrassing home videos is fun again, thanks to this mini camcorder](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini--21.html) (2026-12-16)
+- [Tech Report: Muse arrives on Meta AI glasses in the US](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/tech-report-muse-arrives-on-meta-ai-glasses-in-the-us-20.html) (2026-12-16)
+- [This compact 45W power bank with two built-in cables is down to $30](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/this-compact-45w-power-bank-with-two-built-in-cables-is-down-to-3-19.html) (2026-12-16)
+- [UC Berkeley professor launches platform to help academics protect and publish their work in the AI age](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/uc-berkeley-professor-launches-platform-to-help-academics-protect-18.html) (2026-12-16)
 - [Latest Update: UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/latest-update-uks-cma-orders-whatsapp-to-allow-other-ai-agents-af-17.html) (2026-12-15)
 - [The best games of 2026](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/the-best-games-of-2026-16.html) (2026-12-14)
 - [The best apps to make fresh friends right now](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/the-best-apps-to-make-fresh-friends-right-now-15.html) (2026-12-13)
