@@ -5,6 +5,17 @@
   "feed_url": "https://railfansday.github.io/artikelsemuaberita1jam2/feed.json",
   "items": [
     {
+      "id": "29",
+      "url": "https://railfansday.github.io/artikelsemuaberita1jam2/artikel/advancedmd-takes-healthcare-software-used-by-65000-providers-offl-29.html",
+      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+      "content_text": "It is one thing for Facebook to go down and save you a couple hours of doomscrolling, but it’s quite another when your doctor says they can’t send a prescription because their systems are down and they don’t know when they’ll be back up. Unfortunately, that’s the case with the cloud-based healthcare software company AdvancedMD, which is right now in its second day of a technical outage affecting all its systems. The outage has taken offline the firm’s EHR (electronic health records) software, wh",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/01/GettyImages-1424868032.jpg?resize=1200,800",
+      "date_published": "2026-12-18T17:04:15+00:00",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
       "id": "28",
       "url": "https://railfansday.github.io/artikelsemuaberita1jam2/artikel/congress-found-a-guy-theyre-madder-at-than-jensen-huang-28.html",
       "title": "Congress found a guy they’re madder at than Jensen Huang",
