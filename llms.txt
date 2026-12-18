@@ -10,6 +10,9 @@
 - [JSON Feed](https://railfansday.github.io/artikelsemuaberita1jam2/feed.json): JSON Feed 1.1 endpoint
 
 ## Latest Articles
+- [Congress found a guy they’re madder at than Jensen Huang](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/congress-found-a-guy-theyre-madder-at-than-jensen-huang-28.html) (2026-12-17)
+- [Industry News: Googlebooks are getting a new Apps Lab for running Linux apps](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/industry-news-googlebooks-are-getting-a-new-apps-lab-for-running--27.html) (2026-12-17)
+- [Grok offered suicide advice to a man who gambled away his savings, lawsuit says](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-26.html) (2026-12-17)
 - [Google is limiting Search results for users who aren’t signed in](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/google-is-limiting-search-results-for-users-who-arent-signed-in-25.html) (2026-12-17)
 - [Tech Report: Tesla spent 2026 quietly quitting the car business](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/tech-report-tesla-spent-2026-quietly-quitting-the-car-business-24.html) (2026-12-17)
 - [Avengers: Doomsday is the quintessential Marvel disappointment](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/avengers-doomsday-is-the-quintessential-marvel-disappointment-23.html) (2026-12-16)
