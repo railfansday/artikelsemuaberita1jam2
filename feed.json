@@ -5,6 +5,28 @@
   "feed_url": "https://railfansday.github.io/artikelsemuaberita1jam2/feed.json",
   "items": [
     {
+      "id": "31",
+      "url": "https://railfansday.github.io/artikelsemuaberita1jam2/artikel/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-rolls-o-31.html",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, rolls out an AI-removing extension",
+      "content_text": "In a $1 billion settlement with the U.S. Federal Trade Commission, Google this week said it will allow schools to disable AI features without losing their access to Google Search. Now, the Electronic Frontier Foundation (EFF), the digital rights nonprofit, is pushing the tech giant to let everyone else make that same decision for themselves. In the meantime, it’s offering a newly introduced extension that removes AI Overviews from Search. On Thursday, the EFF called Google’s push to integrate AI",
+      "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
+      "date_published": "2026-12-18T22:19:44+00:00",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "30",
+      "url": "https://railfansday.github.io/artikelsemuaberita1jam2/artikel/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-i-30.html",
+      "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+      "content_text": "Sequoia Capital has weathered a bumpy couple of years. Roelof Botha was abruptly voted out as the firm’s senior steward last fall, with Pat Grady and Alfred Lin taking the reins. This fall, the firm dialed back much of the expansion it built over two decades, shutting down its Arc accelerator and scout program, closing its London office and merging its early and growth teams. Recent findings suggest that but a look inside the University of California’s private equity portfolio as of June 30 sugg",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/07/GettyImages-1957635505.jpg?resize=1200,675",
+      "date_published": "2026-12-18T22:30:13+00:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
       "id": "29",
       "url": "https://railfansday.github.io/artikelsemuaberita1jam2/artikel/advancedmd-takes-healthcare-software-used-by-65000-providers-offl-29.html",
       "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
@@ -310,17 +332,6 @@
       "date_published": "2026-12-05T15:00:00+00:00",
       "tags": [
         "AI & Tech"
-      ]
-    },
-    {
-      "id": "1",
-      "url": "https://railfansday.github.io/artikelsemuaberita1jam2/artikel/the-verges-2026-holiday-gift-guide-1.html",
-      "title": "The Verge’s 2026 holiday gift guide",
-      "content_text": "Our latest holiday cheat sheet is jam-packed with our favorite tech, along with Play-Doh, vinyl, and plenty of analog picks. According to recent reports, if you buy something from a link, The Verge may earn a commission. See our ethics statement. Sources indicate that if you buy something from a link, The Verge may earn a commission. See our ethics statement. Sources indicate that gift-giving isn’t just about grabbing something solid under a determined spending limit. It’s an expression of love,",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "date_published": "2026-11-06T15:00:00+00:00",
-      "tags": [
-        "General"
       ]
     }
   ]

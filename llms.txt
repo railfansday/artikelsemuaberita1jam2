@@ -10,6 +10,8 @@
 - [JSON Feed](https://railfansday.github.io/artikelsemuaberita1jam2/feed.json): JSON Feed 1.1 endpoint
 
 ## Latest Articles
+- [EFF calls on Google to let everyone turn off AI in Search, rolls out an AI-removing extension](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-rolls-o-31.html) (2026-12-18)
+- [Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-i-30.html) (2026-12-18)
 - [AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/advancedmd-takes-healthcare-software-used-by-65000-providers-offl-29.html) (2026-12-18)
 - [Congress found a guy they’re madder at than Jensen Huang](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/congress-found-a-guy-theyre-madder-at-than-jensen-huang-28.html) (2026-12-17)
 - [Industry News: Googlebooks are getting a new Apps Lab for running Linux apps](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/industry-news-googlebooks-are-getting-a-new-apps-lab-for-running--27.html) (2026-12-17)
