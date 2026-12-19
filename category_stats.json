@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-19T02:17:44.141413",
-  "total_articles": 31,
+  "generated_at": "2026-12-19T06:57:48.867225",
+  "total_articles": 32,
   "by_category": {
+    "General": 16,
     "AI & Tech": 13,
-    "General": 15,
     "EV & Auto": 1,
     "Hardware & Chips": 1,
     "Business & Policy": 1
   },
   "top_sources": {
-    "The Verge": 16,
-    "TechCrunch": 15
+    "TechCrunch": 16,
+    "The Verge": 16
   }
 }

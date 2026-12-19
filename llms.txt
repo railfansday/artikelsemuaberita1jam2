@@ -10,6 +10,7 @@
 - [JSON Feed](https://railfansday.github.io/artikelsemuaberita1jam2/feed.json): JSON Feed 1.1 endpoint
 
 ## Latest Articles
+- [Cybersecurity leaders are not alright](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/cybersecurity-leaders-are-not-alright-32.html) (2026-12-19)
 - [EFF calls on Google to let everyone turn off AI in Search, rolls out an AI-removing extension](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-rolls-o-31.html) (2026-12-18)
 - [Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-i-30.html) (2026-12-18)
 - [AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’](https://railfansday.github.io/artikelsemuaberita1jam2/artikel/advancedmd-takes-healthcare-software-used-by-65000-providers-offl-29.html) (2026-12-18)

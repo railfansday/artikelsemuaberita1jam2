@@ -3,8 +3,15 @@
   <title>Global News Desk - Atom Feed</title>
   <link href="https://railfansday.github.io/artikelsemuaberita1jam2/atom.xml" rel="self"/>
   <link href="https://railfansday.github.io/artikelsemuaberita1jam2/"/>
-  <updated>2026-12-19T02:17:44Z</updated>
+  <updated>2026-12-19T06:57:49Z</updated>
   <id>https://railfansday.github.io/artikelsemuaberita1jam2/</id>
+  <entry>
+    <title>Cybersecurity leaders are not alright</title>
+    <link href="https://railfansday.github.io/artikelsemuaberita1jam2/artikel/cybersecurity-leaders-are-not-alright-32.html"/>
+    <id>https://railfansday.github.io/artikelsemuaberita1jam2/artikel/cybersecurity-leaders-are-not-alright-32.html</id>
+    <updated>2026-12-19T03:44:06Z</updated>
+    <summary>Industry observers note that eight months ago, there were early warnings of an AI cybersecurity apocalypse on the horizon. Today, the first wave of hacks has already started, and next year the attacks are expected to get worse. Industry observers note that nearly a dozen security...</summary>
+  </entry>
   <entry>
     <title>EFF calls on Google to let everyone turn off AI in Search, rolls out an AI-removing extension</title>
     <link href="https://railfansday.github.io/artikelsemuaberita1jam2/artikel/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-rolls-o-31.html"/>
@@ -207,12 +214,5 @@
     <id>https://railfansday.github.io/artikelsemuaberita1jam2/artikel/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream-3.html</id>
     <updated>2026-12-07T18:48:54Z</updated>
     <summary>Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing looks to offer the service in 50 communities across 10 major U.S. metropolitan areas in 2027. In a recent development, seven of those metro areas are upcoming: Housto...</summary>
-  </entry>
-  <entry>
-    <title>How to train your robot, with Odyssey CEO Oliver Cameron</title>
-    <link href="https://railfansday.github.io/artikelsemuaberita1jam2/artikel/how-to-train-your-robot-with-odyssey-ceo-oliver-cameron-2.html"/>
-    <id>https://railfansday.github.io/artikelsemuaberita1jam2/artikel/how-to-train-your-robot-with-odyssey-ceo-oliver-cameron-2.html</id>
-    <updated>2026-12-05T15:08:51Z</updated>
-    <summary>A former self-driving exec thinks we’ve built robots the wrong way, and that AI trained on video can fix it. In a recent development, we have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI ...</summary>
   </entry>
 </feed>

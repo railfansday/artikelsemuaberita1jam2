@@ -5,6 +5,17 @@
   "feed_url": "https://railfansday.github.io/artikelsemuaberita1jam2/feed.json",
   "items": [
     {
+      "id": "32",
+      "url": "https://railfansday.github.io/artikelsemuaberita1jam2/artikel/cybersecurity-leaders-are-not-alright-32.html",
+      "title": "Cybersecurity leaders are not alright",
+      "content_text": "Industry observers note that eight months ago, there were early warnings of an AI cybersecurity apocalypse on the horizon. Today, the first wave of hacks has already started, and next year the attacks are expected to get worse. Industry observers note that nearly a dozen security leaders from corporations, tech and communication companies, cybersecurity defense, and incident response who spoke with me used different words — “exhausted,” “overwhelmed,” and “freaked out” — to describe a universal ",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/office-window-187783642.jpg?resize=1200,819",
+      "date_published": "2026-12-19T02:45:00+00:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
       "id": "31",
       "url": "https://railfansday.github.io/artikelsemuaberita1jam2/artikel/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-rolls-o-31.html",
       "title": "EFF calls on Google to let everyone turn off AI in Search, rolls out an AI-removing extension",
@@ -321,17 +332,6 @@
       "date_published": "2026-12-07T18:39:09+00:00",
       "tags": [
         "General"
-      ]
-    },
-    {
-      "id": "2",
-      "url": "https://railfansday.github.io/artikelsemuaberita1jam2/artikel/how-to-train-your-robot-with-odyssey-ceo-oliver-cameron-2.html",
-      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "content_text": "A former self-driving exec thinks we’ve built robots the wrong way, and that AI trained on video can fix it. In a recent development, we have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving cars, and you’ll hear him say he thinks the industry went",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200",
-      "date_published": "2026-12-05T15:00:00+00:00",
-      "tags": [
-        "AI & Tech"
       ]
     }
   ]
